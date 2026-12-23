@@ -171,16 +171,6 @@
                             echo '</div>';
                         }    
                     ?>
-                    <!-- <div id="carrossel-retratos" class="carousel slide carousel-fade w-100" data-bs-ride="carousel" data-bs-pause="false" data-bs-interval="4000" style="height: 450px;">
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="https://static.wixstatic.com/media/e139a4_6caebbaf7f734d1682b9ac9edfdb9e15~mv2_d_2048_1365_s_2.jpg" class="w-100 image-row" alt="Carrossel Retrato Image 1">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="https://static.wixstatic.com/media/e139a4_ef0ac8c1f1514326a3e34480abc5b9c9~mv2.jpg" class="w-100 image-row" alt="Carrossel Retrato Image 2">
-                            </div>
-                        </div>
-                    </div> -->
                     <span class="image-hover-text">Retratos</span>
                 </a>
             </div>
@@ -327,13 +317,13 @@
                     <div id="carrossel-corporativo" class="carousel slide carousel-fade w-100" data-bs-ride="carousel" data-bs-pause="false">
                         <div class="carousel-inner">
                             <div class="carousel-item active" data-bs-interval="2500">
-                                <img src="https://static.wixstatic.com/media/e139a4_67021da088a647c88a658ac2ed8e9474~mv2_d_2048_1365_s_2.jpg" class="w-100 image-row" alt="Carrossel Clientes Image 1">
+                                <img src="./assets/clients/clients_carrossel_demo-1013.jpg" class="w-100 image-row" alt="Carrossel Clientes Image 1">
                             </div>
                             <div class="carousel-item" data-bs-interval="5000">
-                                <img src="https://static.wixstatic.com/media/e139a4_8fe5954414ee4281bad13f9cf9799bfb~mv2.jpg" class="w-100 image-row" alt="Carrossel Clientes Image 2">
+                                <img src="./assets/clients/clients_carrossel_demo-1012.jpg" class="w-100 image-row" alt="Carrossel Clientes Image 2">
                             </div>
                             <div class="carousel-item" data-bs-interval="2500">
-                                <img src="https://static.wixstatic.com/media/e139a4_d38b9ab9f56341f889953bc6e6fc0c83~mv2.jpg" class="w-100 image-row" alt="Carrossel Clientes Image 3">
+                                <img src="./assets/clients/clients_carrossel_demo-1011.jpg" class="w-100 image-row" alt="Carrossel Clientes Image 3">
                             </div>
                         </div>
                     </div>

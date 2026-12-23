@@ -15,9 +15,9 @@ if ($action === 'prepare') {
     $schema = file_get_contents(__DIR__ . '/../database/schema.sql');
     $pdo->exec(str_replace('CHAR(64)', 'CHAR(32)', $schema));
     $pdo->exec(file_get_contents(__DIR__ . '/../database/upgrade-security.sql'));
-    $seed = file_get_contents(__DIR__ . '/../database/seed-pictures.sql');
+    $seed = file_get_contents(__DIR__ . '/../database/seed-demo-photos.sql');
     $pdo->exec($seed); $pdo->exec($seed);
-    if ((int) $pdo->query('SELECT COUNT(*) FROM tb_image')->fetchColumn() !== 12) throw new RuntimeException('Seed must be repeatable.');
+    if ((int) $pdo->query('SELECT COUNT(*) FROM tb_image')->fetchColumn() !== 59) throw new RuntimeException('Seed must be repeatable.');
     $pdo->exec("INSERT INTO tb_image (nome, referencia, localizacao, status, destaque_carrossel, criado_por) VALUES ('pictures_gallery_paulo-barete.png', 'pictures', 'gallery', 1, 1, 'SETUP'), ('about_paulo-barete.png', 'about', 'capa_principal', 1, 0, 'SETUP')");
     $pdo->exec("UPDATE tb_parametro SET input_value = 'Paulo Bareta, 30 anos de carreira' WHERE input_reference = 'textarea_about_capa'");
     $migration = file_get_contents(__DIR__ . '/../database/rebrand-nilo-vesper.sql');
