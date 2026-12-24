@@ -6,7 +6,7 @@ As credenciais do banco não devem ser editadas no PHP nem enviadas ao GitHub. C
 
 1. Selecione o banco já criado no phpMyAdmin.
 2. Importe [database/schema.sql](../database/schema.sql). Ele não executa DROP, não cria outro banco e não contém contas com senha padrão. Se já houver tabelas com esses nomes, pare e use a opção de migração abaixo.
-3. Opcionalmente importe [database/seed-pictures.sql](../database/seed-pictures.sql). As 13 imagens referenciadas existem no repositório. O seed evita duplicação ao repetir; não modifica arquivos.
+3. Opcionalmente importe [database/seed-demo-photos.sql](../database/seed-demo-photos.sql). As 59 imagens referenciadas existem no repositório; origem, licença e créditos estão em [demo-photos.md](demo-photos.md). O seed evita duplicação ao repetir; não modifica arquivos.
 4. No computador local, na pasta do projeto, execute `php deploy/admin-setup.php`. Informe o e-mail do administrador. O comando gera uma senha aleatória e o arquivo privado `.deploy-artifacts/admin-setup.sql`; não acessa o banco.
 5. Guarde a senha em um gerenciador, importe o SQL gerado pelo phpMyAdmin e apague o arquivo local depois. Ele contém um hash de senha e não deve ser compartilhado ou versionado. O comando cria ou atualiza apenas o usuário de ID 1.
 6. Configure as credenciais privadas no servidor, entre no painel e preencha textos e contatos. Valide login, imagens e formulário antes de liberar o domínio.

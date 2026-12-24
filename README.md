@@ -20,3 +20,5 @@ npm run deploy:plan
 Configuração do banco e criação segura do administrador: [docs/database-setup.md](docs/database-setup.md).
 
 Preparação automática de fotos grandes e limites da hospedagem: [docs/image-uploads.md](docs/image-uploads.md).
+
+Fotos de demonstração, licença, créditos e como publicá-las: [docs/demo-photos.md](docs/demo-photos.md).

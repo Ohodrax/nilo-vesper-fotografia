@@ -132,8 +132,8 @@ try {
       await page.evaluate(() => renderPage(document.getElementById('nav-menu-pictures')));
       const input = page.locator('input[type=file][oninput*="gallery"]').first();
       const uploadResponse = page.waitForResponse(response => response.url().endsWith('/control/c_uploadFile_save.php'));
-      // This approved 18 MP photo also exceeds the default 2 MiB PHP upload limit.
-      await input.setInputFiles(path.join(root, 'assets/clients/clients_banner_clientes.jpg'));
+      // This 21 MP free-licence photo (see docs/demo-photos.md) also exceeds the default 2 MiB PHP upload limit.
+      await input.setInputFiles(path.join(root, 'tests/fixtures/upload-21mp.jpg'));
       const response = await uploadResponse;
       assert.equal(response.status(), 200);
       assert.equal((await response.json()).return, true);
