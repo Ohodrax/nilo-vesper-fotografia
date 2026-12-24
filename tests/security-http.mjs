@@ -73,6 +73,9 @@ try {
   const gallery = await visitor.post('/ajax/a_renderSite_galleryImages.php', { referenceRef: 'pictures', renderedRef: '0' });
   assert.equal(gallery.status, 200);
   assert.doesNotMatch(gallery.text, /barete/i);
+  // Gallery photos load from the domain that served the page, whatever APP_URL says.
+  assert.match(gallery.text, /<img src="\/assets\/pictures\/[^"\/]+"/);
+  assert.doesNotMatch(gallery.text, /<img src="(?:[a-z][a-z0-9+.-]*:)?\/\//i);
   checks++;
   const owner = new Browser();
   const admin = await owner.login('owner@example.invalid', 'test-password-owner-123');
